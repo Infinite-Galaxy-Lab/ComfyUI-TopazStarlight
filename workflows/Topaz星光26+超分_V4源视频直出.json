@@ -1,0 +1,443 @@
+{
+  "id": "9e6631b9-0a3e-47c0-8973-dddf7f5bf3ca",
+  "revision": 0,
+  "last_node_id": 3,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "TopazStarlightTuning",
+      "pos": [
+        80,
+        720
+      ],
+      "size": [
+        390,
+        760
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "预设",
+          "name": "preset",
+          "type": "COMBO",
+          "widget": {
+            "name": "preset"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "时间块帧数",
+          "name": "chunk_size",
+          "type": "INT",
+          "widget": {
+            "name": "chunk_size"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "时间重叠帧数",
+          "name": "overlap",
+          "type": "INT",
+          "widget": {
+            "name": "overlap"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "VAE 单层显存上限 GiB",
+          "name": "vae_conv_max_mem",
+          "type": "FLOAT",
+          "widget": {
+            "name": "vae_conv_max_mem"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "VAE 编码分块",
+          "name": "vae_encode_tiled",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "vae_encode_tiled"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "VAE 编码 tile",
+          "name": "vae_encode_tile_size",
+          "type": "INT",
+          "widget": {
+            "name": "vae_encode_tile_size"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "VAE 编码 tile 重叠",
+          "name": "vae_encode_tile_overlap",
+          "type": "INT",
+          "widget": {
+            "name": "vae_encode_tile_overlap"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "VAE 解码分块",
+          "name": "vae_decode_tiled",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "vae_decode_tiled"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "VAE 解码 tile",
+          "name": "vae_decode_tile_size",
+          "type": "INT",
+          "widget": {
+            "name": "vae_decode_tile_size"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "VAE 解码 tile 重叠",
+          "name": "vae_decode_tile_overlap",
+          "type": "INT",
+          "widget": {
+            "name": "vae_decode_tile_overlap"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "VAE 时间切片",
+          "name": "vae_causal_split",
+          "type": "INT",
+          "widget": {
+            "name": "vae_causal_split"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "DiT block chunk",
+          "name": "dit_block_chunk",
+          "type": "INT",
+          "widget": {
+            "name": "dit_block_chunk"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "DiT MLP chunk",
+          "name": "dit_mlp_chunk",
+          "type": "INT",
+          "widget": {
+            "name": "dit_mlp_chunk"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "DiT 注意力窗口组",
+          "name": "dit_win_group",
+          "type": "INT",
+          "widget": {
+            "name": "dit_win_group"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "DiT tile 行数",
+          "name": "dit_tile_rows",
+          "type": "INT",
+          "widget": {
+            "name": "dit_tile_rows"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "DiT tile 列数",
+          "name": "dit_tile_cols",
+          "type": "INT",
+          "widget": {
+            "name": "dit_tile_cols"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "DiT tile overlap",
+          "name": "dit_tile_overlap",
+          "type": "FLOAT",
+          "widget": {
+            "name": "dit_tile_overlap"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "调优配置",
+          "name": "调优配置",
+          "type": "TOPAZ_TUNING",
+          "slot_index": 0,
+          "links": [
+            1
+          ]
+        }
+      ],
+      "title": "调优：自动按显存",
+      "properties": {
+        "Node name for S&R": "TopazStarlightTuning"
+      },
+      "widgets_values": [
+        "自动按当前显存",
+        121,
+        21,
+        0.5,
+        true,
+        640,
+        80,
+        true,
+        480,
+        60,
+        4,
+        16384,
+        16384,
+        10,
+        0,
+        0,
+        0.1,
+        "CUDA 12.8 (原生)",
+        "PyTorch 2.7.0+cu128 (原生)",
+        "引擎当前 (自动)"
+      ],
+      "widgets_values_named": {
+        "preset": "自动按当前显存",
+        "chunk_size": 121,
+        "overlap": 21,
+        "vae_conv_max_mem": 0.5,
+        "vae_encode_tiled": true,
+        "vae_encode_tile_size": 640,
+        "vae_encode_tile_overlap": 80,
+        "vae_decode_tiled": true,
+        "vae_decode_tile_size": 480,
+        "vae_decode_tile_overlap": 60,
+        "vae_causal_split": 4,
+        "dit_block_chunk": 16384,
+        "dit_mlp_chunk": 16384,
+        "dit_win_group": 10,
+        "dit_tile_rows": 0,
+        "dit_tile_cols": 0,
+        "dit_tile_overlap": 0.1
+      }
+    },
+    {
+      "id": 2,
+      "type": "TopazStarlightSourceVideo",
+      "pos": [
+        520,
+        390
+      ],
+      "size": [
+        400,
+        340
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "调优配置",
+          "name": "调优配置",
+          "shape": 7,
+          "type": "TOPAZ_TUNING",
+          "link": 1
+        },
+        {
+          "localized_name": "视频文件",
+          "name": "视频文件",
+          "type": "COMBO",
+          "widget": {
+            "name": "视频文件"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "模型",
+          "name": "模型",
+          "type": "COMBO",
+          "widget": {
+            "name": "模型"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "显存上限",
+          "name": "显存上限",
+          "type": "FLOAT",
+          "widget": {
+            "name": "显存上限"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "放大倍数",
+          "name": "放大倍数",
+          "type": "FLOAT",
+          "widget": {
+            "name": "放大倍数"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "帧数上限",
+          "name": "帧数上限",
+          "type": "INT",
+          "widget": {
+            "name": "帧数上限"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "增强强度",
+          "name": "增强强度",
+          "type": "FLOAT",
+          "widget": {
+            "name": "增强强度"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "文件名前缀",
+          "name": "文件名前缀",
+          "type": "STRING",
+          "widget": {
+            "name": "文件名前缀"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "音轨码率",
+          "name": "音轨码率",
+          "type": "INT",
+          "widget": {
+            "name": "音轨码率"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "中间编码",
+          "name": "中间编码",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "中间编码"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "视频QP",
+          "name": "视频QP",
+          "type": "INT",
+          "widget": {
+            "name": "视频QP"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "视频路径",
+          "name": "视频路径",
+          "type": "STRING",
+          "widget": {
+            "name": "视频路径"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "文件路径",
+          "name": "文件路径",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "星光2.6 源视频直出 V4",
+      "properties": {
+        "Node name for S&R": "TopazStarlightSourceVideo"
+      },
+      "widgets_values": [
+        "AZIS - HOP _ АЗИС - Хоп (Official Music Video)(480P).mp4",
+        "星光 2.6",
+        7.5,
+        2,
+        1525,
+        0.8,
+        "TopazStarlight/直出/源视频/",
+        320,
+        "h264 NVENC (手动 QP)",
+        18,
+        "E:\\ComfyUI-aki-v3\\ComfyUI\\input\\AZIS - HOP _ АЗИС - Хоп (Official Music Video)(480P).mp4"
+      ],
+      "widgets_values_named": {
+        "视频文件": "AZIS - HOP _ АЗИС - Хоп (Official Music Video)(480P).mp4",
+        "模型": "星光 2.6",
+        "显存上限": 7.5,
+        "放大倍数": 2,
+        "帧数上限": 1525,
+        "增强强度": 0.8,
+        "文件名前缀": "TopazStarlight/直出/源视频/",
+        "音轨码率": 320,
+        "中间编码": "h264 NVENC (手动 QP)",
+        "视频QP": 18,
+        "视频路径": "E:\\ComfyUI-aki-v3\\ComfyUI\\input\\AZIS - HOP _ АЗИС - Хоп (Official Music Video)(480P).mp4"
+      }
+    },
+    {
+      "id": 3,
+      "type": "MarkdownNote",
+      "pos": [
+        80,
+        50
+      ],
+      "size": [
+        640,
+        340
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "V4 源视频直出说明",
+      "properties": {},
+      "widgets_values": [
+        "## Topaz 星光2.6 V4（源视频直出）\n\n**核心变化**\n- 视频路径优先：可填写任意本地绝对路径，不再限制在 ComfyUI/input。\n- 不经过 VHS LoadVideo → IMAGE 批次。\n- 星光引擎直接读取源视频，不会生成整段图像缓存。\n- 帧率自动读取，输出继承源视频帧率。\n- 源音轨优先直接复制；不兼容时才回退 AAC 320k。\n\n**当前预置**\n- 视频文件下拉框：AZIS - HOP ... (480P).mp4\n- 视频路径：同一文件的绝对路径（路径优先）\n- 前1525帧，放大2×，增强0.8\n- 编码：h264 NVENC 手动 QP，默认18；数字越小码率越高\n\n**低显存**\n- 调优节点按当前显存选择。\n- 720p输入→1080p输出时，8GB卡建议先选低显存预设；chunk可用49或33。"
+      ],
+      "widgets_values_named": {
+        "text": "## Topaz 星光2.6 V4（源视频直出）\n\n**核心变化**\n- 视频路径优先：可填写任意本地绝对路径，不再限制在 ComfyUI/input。\n- 不经过 VHS LoadVideo → IMAGE 批次。\n- 星光引擎直接读取源视频，不会生成整段图像缓存。\n- 帧率自动读取，输出继承源视频帧率。\n- 源音轨优先直接复制；不兼容时才回退 AAC 320k。\n\n**当前预置**\n- 视频文件下拉框：AZIS - HOP ... (480P).mp4\n- 视频路径：同一文件的绝对路径（路径优先）\n- 前1525帧，放大2×，增强0.8\n- 编码：h264 NVENC 手动 QP，默认18；数字越小码率越高\n\n**低显存**\n- 调优节点按当前显存选择。\n- 720p输入→1080p输出时，8GB卡建议先选低显存预设；chunk可用49或33。"
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "TOPAZ_TUNING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.55,
+      "offset": [
+        80,
+        120
+      ]
+    }
+  },
+  "version": 0.4
+}

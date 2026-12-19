@@ -60,6 +60,8 @@ ComfyUI/user/default/workflows/
 4. 确认能正常出片、音轨正常、帧率正确。
 5. 正式运行时再放开帧数。
 
+云主机部署步骤见 [`docs/云部署操作手册.md`](docs/云部署操作手册.md)。
+
 ## 调优
 
 `TopazStarlightTuning` 提供推荐预设和完整自定义参数。

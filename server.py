@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Local-only routes for Topaz source-video selection."""
+"""Routes for Topaz source-video selection."""
 import asyncio
 import os
 import threading
@@ -65,15 +65,11 @@ def _choose_video_file():
 
 @PromptServer.instance.routes.get('/topaz/select_video')
 async def select_video_info(request):
-    return web.json_response({'ok': True, 'method': 'POST', 'local_only': True})
+    return web.json_response({'ok': True, 'method': 'POST', 'local_only': False})
 
 
 @PromptServer.instance.routes.post('/topaz/select_video')
 async def select_video(request):
-    remote = str(request.remote or '')
-    if remote not in ('127.0.0.1', '::1', '::ffff:127.0.0.1'):
-        return web.json_response(
-            {'error': '文件选择按钮只允许本机访问ComfyUI时使用'}, status=403)
     result = await asyncio.to_thread(_choose_video_file)
     if result.get('busy'):
         return web.json_response(result, status=409)
